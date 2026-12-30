@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#24222a">
+<title>해운대·장산역 림뷰티 | 네이버 예약 · 문의 · 오시는 길</title>
+<meta name="description" content="해운대·장산역 림뷰티 — 20년 경력 원장 1:1 반영구 · 두피 · 피부톤. 네이버 예약, 네이버 톡톡, 전화, 문자, 네이버 플레이스 후기, 오시는 길, 인스타그램 링크 모음.">
+<link rel="canonical" href="https://rim6676-source.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="해운대·장산역 림뷰티">
+<meta property="og:title" content="해운대·장산역 림뷰티">
+<meta property="og:description" content="20년 경력 원장 1:1 반영구 · 두피 · 피부톤 · 서면점과 무관한 해운대 단독 매장 · 3시간 무료 주차">
+<meta property="og:url" content="https://rim6676-source.github.io/">
+<meta property="og:image" content="https://rim6676-source.github.io/assets/logo.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<!-- Pretendard (한글 가독성 최적화). 로드 실패 시 시스템 산세리프로 자연 대체 -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style>
+  :root{
+    --blush:#ffd6d6;
+    --blush-deep:#f0b4bd;
+    --ink:#2f2830;
+    --white:255 255 255;
+    --bg-top:#3d3945;
+    --bg-mid:#2a2832;
+    --bg-bottom:#18171e;
+    --btn-max:420px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+
+  html,body{margin:0;padding:0;}
+
+  html{
+    -webkit-text-size-adjust:100%;
+    min-height:100%;
+    background-color:var(--bg-bottom);
+    /* 배경은 html 전체(문서 높이)에 깔아 iOS Safari·긴 화면에서도 끊기지 않게 함 */
+    background-image:
+      radial-gradient(120% 60% at 50% -8%, rgba(255,214,214,.22) 0%, rgba(255,214,214,0) 62%),
+      radial-gradient(90% 50% at 50% 108%, rgba(163,171,160,.10) 0%, rgba(163,171,160,0) 70%),
+      linear-gradient(168deg, var(--bg-top) 0%, var(--bg-mid) 46%, var(--bg-bottom) 100%);
+    background-repeat:no-repeat;
+    background-size:100% 100%;
+  }
+
+  body{
+    min-height:100vh;
+    min-height:100svh;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,
+                "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    color:#fff;
+    background:transparent;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+
+  .page{
+    width:100%;
+    max-width:var(--btn-max);
+    margin:0 auto;
+    padding:clamp(20px,5vh,46px) 20px clamp(16px,2.5vh,28px);
+    padding-left:max(20px, env(safe-area-inset-left));
+    padding-right:max(20px, env(safe-area-inset-right));
+    padding-bottom:max(16px, env(safe-area-inset-bottom));
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-height:100vh;
+    min-height:100svh;
+  }
+
+  /* ---------- 프로필 ---------- */
+  .profile{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    margin-bottom:clamp(18px,3.2vh,28px);
+  }
+
+  .avatar{
+    width:clamp(96px,27vw,122px);
+    height:clamp(96px,27vw,122px);
+    border-radius:50%;
+    overflow:hidden;
+    border:2px solid rgb(var(--white) / .88);
+    box-shadow:
+      0 14px 34px rgba(0,0,0,.42),
+      0 0 0 7px rgba(255,214,214,.10);
+    background:#ffd6d6;
+    flex:none;
+  }
+
+  .avatar img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+
+  .title{
+    margin:clamp(14px,2.2vh,20px) 0 0;
+    font-size:clamp(22px,6vw,26px);
+    font-weight:700;
+    line-height:1.3;
+    letter-spacing:-.015em;
+    color:#fff;
+    text-shadow:0 2px 12px rgba(0,0,0,.25);
+  }
+
+  .tagline{
+    margin:8px 0 0;
+    font-size:clamp(14px,3.8vw,15px);
+    font-weight:500;
+    line-height:1.5;
+    letter-spacing:-.005em;
+    color:rgb(var(--white) / .86);
+  }
+
+  .notice{
+    margin:10px 0 0;
+    padding:5px 12px;
+    border-radius:999px;
+    font-size:clamp(11px,3.05vw,12px);
+    font-weight:500;
+    line-height:1.45;
+    letter-spacing:-.005em;
+    color:rgb(var(--white) / .72);
+    background:rgb(var(--white) / .06);
+    border:1px solid rgb(var(--white) / .14);
+  }
+
+  /* ---------- 링크 버튼 목록 ---------- */
+  /*
+    ▶ 버튼 추가·수정 방법
+      아래 <nav class="links"> 안에 <a class="link-btn"> 한 줄을 복사해서 붙이면 됩니다.
+      - 첫 번째 버튼은 자동으로 가장 강조된(블러시 컬러) 버튼으로 표시됩니다.
+      - 강조 버튼을 바꾸고 싶으면 강조할 <a>에 class="link-btn is-primary"만 옮겨 주세요.
+      - 예) 카카오톡 채널 링크를 받으면:
+        <a class="link-btn" href="https://pf.kakao.com/_xxxxx" target="_blank" rel="noopener">
+          <span class="link-label">카카오톡 채널</span>
+        </a>
+  */
+  .links{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin:0;
+    padding:0;
+    list-style:none;
+  }
+
+  .links li{
+    width:100%;
+    display:flex;
+  }
+
+  .link-btn{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    min-height:56px;
+    padding:13px 22px;
+    border-radius:999px;
+    border:1px solid rgb(var(--white) / .58);
+    background:rgb(var(--white) / .065);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    color:#fff;
+    font-size:clamp(15px,4.2vw,16.5px);
+    font-weight:500;
+    line-height:1.35;
+    letter-spacing:-.01em;
+    text-align:center;
+    text-decoration:none;
+    -webkit-tap-highlight-color:transparent;
+    transition:transform .16s ease, background-color .16s ease, border-color .16s ease, box-shadow .16s ease;
+  }
+
+  .link-label{
+    display:block;
+    max-width:100%;
+  }
+
+  @media (hover:hover){
+    .link-btn:hover{
+      background:rgb(var(--white) / .13);
+      border-color:rgb(var(--white) / .85);
+      transform:translateY(-2px);
+      box-shadow:0 10px 24px rgba(0,0,0,.28);
+    }
+  }
+
+  .link-btn:active{
+    transform:scale(.985);
+    background:rgb(var(--white) / .17);
+  }
+
+  .link-btn:focus-visible{
+    outline:2px solid var(--blush);
+    outline-offset:3px;
+  }
+
+  /* 가장 강조된 상단 버튼 (네이버 예약) */
+  .link-btn.is-primary{
+    border-color:rgb(var(--white) / .75);
+    background:linear-gradient(135deg, #ffd9d9 0%, #f8c3ca 52%, #eeb0ba 100%);
+    color:var(--ink);
+    font-weight:700;
+    font-size:clamp(15.5px,4.4vw,17px);
+    box-shadow:
+      0 10px 30px rgba(238,176,186,.30),
+      inset 0 1px 0 rgb(var(--white) / .65);
+  }
+
+  @media (hover:hover){
+    .link-btn.is-primary:hover{
+      background:linear-gradient(135deg, #ffe1e1 0%, #fbcbd1 52%, #f3bcc5 100%);
+      border-color:rgb(var(--white) / .9);
+      box-shadow:
+        0 14px 34px rgba(238,176,186,.36),
+        inset 0 1px 0 rgb(var(--white) / .7);
+    }
+  }
+
+  .link-btn.is-primary:active{
+    background:linear-gradient(135deg, #f7cfd3 0%, #eeb6bf 60%, #e5a4af 100%);
+  }
+
+  /* ---------- 하단 정보 ---------- */
+  .footer{
+    margin-top:auto;
+    padding-top:clamp(16px,3vh,32px);
+    text-align:center;
+    font-size:clamp(11px,3vw,12px);
+    font-weight:400;
+    line-height:1.6;
+    text-wrap:balance;
+    letter-spacing:-.005em;
+    color:rgb(var(--white) / .58);
+  }
+
+  .footer p{margin:0;}
+
+  .footer .dot{
+    display:inline-block;
+    margin:0 4px;
+    opacity:.6;
+  }
+
+  .footer a{
+    color:rgb(var(--white) / .72);
+    text-decoration:underline;
+    text-decoration-color:rgb(var(--white) / .3);
+    text-underline-offset:2px;
+  }
+
+  /* ---------- 로드 애니메이션 ---------- */
+  @keyframes fadeUp{
+    from{opacity:0; transform:translateY(8px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+
+  .profile{animation:fadeUp .5s ease both;}
+  .links li{animation:fadeUp .45s ease both;}
+  .links li:nth-child(1){animation-delay:.05s;}
+  .links li:nth-child(2){animation-delay:.10s;}
+  .links li:nth-child(3){animation-delay:.15s;}
+  .links li:nth-child(4){animation-delay:.20s;}
+  .links li:nth-child(5){animation-delay:.25s;}
+  .links li:nth-child(6){animation-delay:.30s;}
+  .links li:nth-child(7){animation-delay:.35s;}
+  .links li:nth-child(8){animation-delay:.40s;}
+  .links li:nth-child(9){animation-delay:.45s;}
+  .links li:nth-child(10){animation-delay:.50s;}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none !important; transition:none !important;}
+  }
+
+  /* ---------- 짧은 화면(가로 전환 등) ---------- */
+  @media (max-height:640px) and (orientation:landscape){
+    .page{padding-top:24px;}
+    .avatar{width:84px;height:84px;}
+    .link-btn{min-height:52px;padding:12px 20px;}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header class="profile">
+    <div class="avatar">
+      <img src="assets/logo.jpg" alt="해운대·장산역 림뷰티 로고" width="640" height="640" fetchpriority="high">
+    </div>
+    <h1 class="title">해운대·장산역 림뷰티</h1>
+    <p class="tagline">20년 경력 원장 1:1 반영구 · 두피 · 피부톤</p>
+    <p class="notice">서면점과 무관한 해운대 단독 매장 · 3시간 무료 주차</p>
+  </header>
+
+  <!-- 링크 버튼: 검증된 실제 주소만 사용 -->
+  <nav class="links" aria-label="림뷰티 바로가기 링크 모음">
+    <li>
+      <a class="link-btn is-primary" href="https://booking.naver.com/booking/13/bizes/1503222" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">네이버 예약 바로가기</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="https://talk.naver.com/w7spvx3" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">네이버 톡톡 문의하기</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="tel:010-9988-6676" aria-label="전화 상담 010-9988-6676으로 전화 연결">
+        <span class="link-label">전화 상담 · 010-9988-6676</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="sms:010-9988-6676" aria-label="010-9988-6676으로 문자 문의하기">
+        <span class="link-label">문자 문의하기</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="https://m.place.naver.com/place/2027677567/home" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">네이버 플레이스 · 후기 보기</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="https://m.place.naver.com/place/2027677567/location" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">오시는 길 (장산역 9번 출구 28m)</span>
+      </a>
+    </li>
+    <li>
+      <a class="link-btn" href="https://www.instagram.com/rimbeauty.kr" target="_blank" rel="noopener noreferrer">
+        <span class="link-label">인스타그램 @rimbeauty.kr</span>
+      </a>
+    </li>
+  </nav>
+
+  <footer class="footer">
+    <p>부산 해운대구 해운대로 802 웅신시네아트 A동 4층 414호</p>
+    <p>매일 11:00–21:00</p>
+  </footer>
+
+</main>
+</body>
+</html>
